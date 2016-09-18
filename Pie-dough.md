@@ -1,0 +1,5 @@
+- 6 tbsp butter
+- 2 tbsp shortening
+- 1 cup flour
+- 1/2 tsp salt
+- 1/4 cup cold water
